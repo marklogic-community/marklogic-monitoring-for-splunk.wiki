@@ -22,7 +22,7 @@ You can override any of the default connection properties for your local MarkLog
 
 ### appInspect
 
-The _appInspect_ task will validate the application using the Splunk [AppInspector](http://dev.splunk.com/view/appinspect/SP-CAAAFAR), you will need to specify your Splunk credentials. You can set these project properties using commandline switches:
+The _appInspect_ task will validate the application using the Splunk [AppInspector](http://dev.splunk.com/view/appinspect/SP-CAAAFAR). You will need to specify your [Splunk credentials](https://www.splunk.com/page/sign_up/splunkbase?redirecturl=https%3A//splunkbase.splunk.com//). You can set these project properties using commandline switches:
 
     ./gradlew build -PappInspectorUsername=myUsername -PappInspectorPassword=myPassword
 
